@@ -1,0 +1,58 @@
+{
+  "name": "JobApplication",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "job_title": {
+      "type": "string"
+    },
+    "job_type": {
+      "type": "string",
+      "enum": [
+        "Frontend Developer",
+        "Backend Developer",
+        "Full Stack Developer",
+        "Mobile Developer",
+        "Data Analyst",
+        "QA Automation",
+        "DevOps",
+        "Cyber Security",
+        "Other"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Saved",
+        "Applied",
+        "HR Call",
+        "Technical Interview",
+        "Home Assignment",
+        "Final Interview",
+        "Offer",
+        "Rejected"
+      ],
+      "default": "Saved"
+    },
+    "application_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "job_url": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "user_email",
+    "company",
+    "job_title"
+  ]
+}

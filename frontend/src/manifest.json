@@ -1,0 +1,29 @@
+{
+  "name": "NextStep - Career Guidance",
+  "short_name": "NextStep",
+  "description": "Your AI-powered career guidance platform for students",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#22c55e",
+  "icons": [
+    {
+      "src": "https://media.base44.com/images/public/6a1843fba0285b1268ed8a9b/f4fb32fbd_WhatsAppImage2026-05-28at183845.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "https://media.base44.com/images/public/6a1843fba0285b1268ed8a9b/f4fb32fbd_WhatsAppImage2026-05-28at183845.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "https://media.base44.com/images/public/6a1843fba0285b1268ed8a9b/f4fb32fbd_WhatsAppImage2026-05-28at183845.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ]
+}

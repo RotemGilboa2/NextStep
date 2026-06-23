@@ -1,0 +1,39 @@
+{
+  "name": "UserProgress",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email of the user"
+    },
+    "degree": {
+      "type": "string",
+      "description": "Selected degree"
+    },
+    "selected_job_paths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Selected job paths"
+    },
+    "completed_stages": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "description": "Array of completed stage numbers [1,2,3]"
+    },
+    "progress_percentage": {
+      "type": "number",
+      "description": "Overall progress 0-100"
+    },
+    "profile_image_url": {
+      "type": "string",
+      "description": "Profile image URL"
+    }
+  },
+  "required": [
+    "user_email"
+  ]
+}
